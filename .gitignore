@@ -1,0 +1,22 @@
+# Ignore everything by default
+/*
+
+# Allow model implementations
+!/.gitignore
+!/models/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Ignore sensitive configurations
+.env
+.env.*
+*.pem
+*.key
